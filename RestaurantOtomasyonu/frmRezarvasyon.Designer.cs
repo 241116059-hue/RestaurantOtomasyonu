@@ -38,9 +38,9 @@
             this.btnGeri.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnGeri.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnGeri.ForeColor = System.Drawing.Color.White;
-            this.btnGeri.Location = new System.Drawing.Point(304, 113);
+            this.btnGeri.Location = new System.Drawing.Point(936, 611);
             this.btnGeri.Name = "btnGeri";
-            this.btnGeri.Size = new System.Drawing.Size(384, 254);
+            this.btnGeri.Size = new System.Drawing.Size(72, 61);
             this.btnGeri.TabIndex = 12;
             this.btnGeri.UseVisualStyleBackColor = true;
             this.btnGeri.Click += new System.EventHandler(this.btnGeri_Click);
@@ -49,8 +49,8 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(18F, 41F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::RestaurantOtomasyonu.Properties.Resources.indir;
-            this.ClientSize = new System.Drawing.Size(1000, 500);
+            this.BackgroundImage = global::RestaurantOtomasyonu.Properties.Resources.indir__2_;
+            this.ClientSize = new System.Drawing.Size(1138, 684);
             this.Controls.Add(this.btnGeri);
             this.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;

@@ -90,9 +90,9 @@
             this.button1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.button1.Cursor = System.Windows.Forms.Cursors.Hand;
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.button1.Location = new System.Drawing.Point(985, 80);
+            this.button1.Location = new System.Drawing.Point(985, 54);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(317, 103);
+            this.button1.Size = new System.Drawing.Size(317, 129);
             this.button1.TabIndex = 2;
             this.button1.UseVisualStyleBackColor = true;
             // 

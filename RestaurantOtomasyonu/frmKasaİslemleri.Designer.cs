@@ -38,9 +38,9 @@
             this.btnGeri.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnGeri.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnGeri.ForeColor = System.Drawing.Color.White;
-            this.btnGeri.Location = new System.Drawing.Point(288, 144);
+            this.btnGeri.Location = new System.Drawing.Point(12, 329);
             this.btnGeri.Name = "btnGeri";
-            this.btnGeri.Size = new System.Drawing.Size(226, 218);
+            this.btnGeri.Size = new System.Drawing.Size(75, 109);
             this.btnGeri.TabIndex = 13;
             this.btnGeri.UseVisualStyleBackColor = true;
             this.btnGeri.Click += new System.EventHandler(this.btnGeri_Click);

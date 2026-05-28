@@ -481,7 +481,7 @@
             this.Controls.Add(this.label10);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frmBill";
-            this.Text = "frmBill";
+            this.Text = "HESAP ÖDEME";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.frmBill_Load);
             this.groupBox1.ResumeLayout(false);

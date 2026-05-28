@@ -127,7 +127,7 @@
             this.txtMTelefon.Margin = new System.Windows.Forms.Padding(6, 7, 6, 7);
             this.txtMTelefon.Multiline = true;
             this.txtMTelefon.Name = "txtMTelefon";
-            this.txtMTelefon.Size = new System.Drawing.Size(250, 48);
+            this.txtMTelefon.Size = new System.Drawing.Size(254, 48);
             this.txtMTelefon.TabIndex = 0;
             // 
             // label4

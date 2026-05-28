@@ -56,7 +56,7 @@
             this.btnGeri.ForeColor = System.Drawing.Color.White;
             this.btnGeri.Location = new System.Drawing.Point(681, 355);
             this.btnGeri.Name = "btnGeri";
-            this.btnGeri.Size = new System.Drawing.Size(107, 83);
+            this.btnGeri.Size = new System.Drawing.Size(88, 83);
             this.btnGeri.TabIndex = 10;
             this.btnGeri.UseVisualStyleBackColor = true;
             this.btnGeri.Click += new System.EventHandler(this.btnGeri_Click);
