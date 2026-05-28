@@ -63,6 +63,7 @@
     <Compile Include="cRezarvasyon.cs" />
     <Compile Include="cSiparis.cs" />
     <Compile Include="cUrunCesitleri.cs" />
+    <Compile Include="cUrunler.cs" />
     <Compile Include="frmBill.cs">
       <SubType>Form</SubType>
     </Compile>

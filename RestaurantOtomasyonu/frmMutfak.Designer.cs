@@ -39,7 +39,7 @@
             this.btnCikis.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnCikis.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnCikis.ForeColor = System.Drawing.Color.White;
-            this.btnCikis.Location = new System.Drawing.Point(377, 351);
+            this.btnCikis.Location = new System.Drawing.Point(585, 353);
             this.btnCikis.Name = "btnCikis";
             this.btnCikis.Size = new System.Drawing.Size(90, 87);
             this.btnCikis.TabIndex = 5;
@@ -54,9 +54,9 @@
             this.btnGeri.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnGeri.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnGeri.ForeColor = System.Drawing.Color.White;
-            this.btnGeri.Location = new System.Drawing.Point(308, 141);
+            this.btnGeri.Location = new System.Drawing.Point(681, 355);
             this.btnGeri.Name = "btnGeri";
-            this.btnGeri.Size = new System.Drawing.Size(232, 182);
+            this.btnGeri.Size = new System.Drawing.Size(107, 83);
             this.btnGeri.TabIndex = 10;
             this.btnGeri.UseVisualStyleBackColor = true;
             this.btnGeri.Click += new System.EventHandler(this.btnGeri_Click);
